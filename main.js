@@ -5,6 +5,7 @@ let body = document.querySelector("body")
 let no = document.getElementById("btn2")
 let message = document.getElementById("message")
 let text = document.getElementById("text")
+let crushname = document.getElementById("crushname")
 
 yes.addEventListener("click", () => {
     // console.log("hello");
@@ -26,10 +27,22 @@ btn1.style.fontSize = "20px"
 
 
 
+
+
+
+
 no.addEventListener("mouseover", 
     ()=>{
         no.style.position = "absolute"
         no.style.left = Math.random() * (window.innerWidth - no.offsetWidth) + "px"
         no.style.top = Math.random() * (window.innerHeight - no.offsetHeight) + "px"
     }
+    
 )
+
+let trackname= prompt("write your crush name ")
+crushname.innerText= trackname
+
+crushname.style.color= "rgb(138, 62, 138)"
+crushname.style.textTransform="uppercase"
+ 
