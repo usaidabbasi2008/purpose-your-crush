@@ -17,13 +17,13 @@ img.src ="images/cute-excited.gif"
     text.style.fontSize = "50px"
     body.style.backgroundColor =" #ffbbd0"
   btn1.innerText = "i love you too";
-  message.innerText = "#USAEEN";
   text.style.color = "rgb(114, 38, 76)";
   btn1.style.color = "rgb(73, 7, 73)";
 text.style.fontWeight = "bolder";
 btn1.style.fontSize = "20px"
-});
+message.innerText="#made by usaid"
 
+});
 
 
 
